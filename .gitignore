@@ -1,0 +1,27 @@
+# ==========================================
+# Local datasets and archives
+# ==========================================
+data/
+*.csv
+
+# ==========================================
+# Experiments and temporary files
+# ==========================================
+*.log
+*.tmp
+*.bak
+temp/
+tmp/
+
+# ==========================================
+# Local experiment outputs
+# ==========================================
+experiments/*.log
+experiments/*.tmp
+
+# ==========================================
+# Preserve important deliverables
+# ==========================================
+!submission.csv
+!README.md
+!.gitignore
