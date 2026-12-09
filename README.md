@@ -1,7 +1,7 @@
 
 # 🎅 Santa 2026 — Kaggle Competition
 
-An optimized arithmetic-program generation solution
+An optimized arithmetic program generation solution
 for the Kaggle Santa 2026 competition.
 
 The objective is to construct efficient programs that
@@ -39,7 +39,7 @@ constraints and produce every required target.
 
 ## 🧠 Approach
 
-The solution uses a portfolio-based optimization
+The solution uses a portfolio based optimization
 strategy.
 
 Instead of relying on a single program generator,
@@ -186,13 +186,13 @@ validation before submission.
 
 Potential research directions:
 
-- Common-subexpression elimination.
-- Shared intermediate-value optimization.
+- Common subexpression elimination.
+- Shared intermediate value optimization.
 - Arithmetic expression dictionaries.
 - Backward target decomposition.
 - Register allocation and scheduling.
-- Search-based program compression.
-- Puzzle-specific optimization strategies.
+- Search based program compression.
+- Puzzle specific optimization strategies.
 
 The goal is to reduce the total instruction count
 while preserving correctness across every puzzle.
